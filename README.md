@@ -10,6 +10,7 @@ Colección de scripts y casos de estudio desarrollados en Python durante la form
 | [sistema_ventas_churrascos.py](./sistema_ventas_churrascos.py) | Gestión de pedidos, cálculo de totales y reportes de ventas. |
 | [sistema_lavanderia_vip.py](./sistema_lavanderia_vip.py) | Atención por cliente, cálculo de descuentos VIP y reportes de lavandería. |
 | [sistema_ventas_verduleria.py](./sistema_ventas_verduleria.py) | Menú de precios, ventas por kilogramo y reportes de recaudación. |
+| [sistema_venta_pasajes_aerolinea.py](./sistema_venta_pasajes_aerolinea.py) | Cotización de pasajes aéreos con clase, descuentos y recargos por equipaje. |
 | [venta_entradas_cine.py](./venta_entradas_cine.py) | Venta de entradas de cine por cliente con ciclos anidados. |
 | [venta_entradas_cine_validado.py](./venta_entradas_cine_validado.py) | Venta de entradas de cine con validación de enteros positivos. |
 
